@@ -1,0 +1,208 @@
+{
+ "pyqTotal": 1320,
+ "caTotal": 181,
+ "span": "30 Sep to 28 Oct 2026, 53 shifts",
+ "caChapters": [
+  {
+   "name": "Appointments",
+   "n": 49
+  },
+  {
+   "name": "Science and Technology",
+   "n": 30
+  },
+  {
+   "name": "International Affairs",
+   "n": 25
+  },
+  {
+   "name": "National Affairs",
+   "n": 19
+  },
+  {
+   "name": "Ranking and Index",
+   "n": 18
+  },
+  {
+   "name": "Awards",
+   "n": 14
+  },
+  {
+   "name": "Sports",
+   "n": 14
+  },
+  {
+   "name": "Govt. Schemes",
+   "n": 5
+  },
+  {
+   "name": "Defence",
+   "n": 4
+  },
+  {
+   "name": "Books and Authors",
+   "n": 3
+  }
+ ],
+ "subjects": [
+  {
+   "name": "Static GK",
+   "n": 314
+  },
+  {
+   "name": "Polity",
+   "n": 186
+  },
+  {
+   "name": "Current Affairs",
+   "n": 181
+  },
+  {
+   "name": "History",
+   "n": 180
+  },
+  {
+   "name": "Economics",
+   "n": 169
+  },
+  {
+   "name": "Geography",
+   "n": 149
+  },
+  {
+   "name": "Environment",
+   "n": 54
+  },
+  {
+   "name": "Physics",
+   "n": 48
+  },
+  {
+   "name": "Biology",
+   "n": 34
+  },
+  {
+   "name": "Chemistry",
+   "n": 5
+  }
+ ],
+ "yearMentions": [
+  {
+   "y": "2001",
+   "n": 1
+  },
+  {
+   "y": "2002",
+   "n": 1
+  },
+  {
+   "y": "2003",
+   "n": 4
+  },
+  {
+   "y": "2004",
+   "n": 1
+  },
+  {
+   "y": "2006",
+   "n": 4
+  },
+  {
+   "y": "2007",
+   "n": 3
+  },
+  {
+   "y": "2008",
+   "n": 1
+  },
+  {
+   "y": "2009",
+   "n": 1
+  },
+  {
+   "y": "2010",
+   "n": 4
+  },
+  {
+   "y": "2012",
+   "n": 2
+  },
+  {
+   "y": "2013",
+   "n": 1
+  },
+  {
+   "y": "2015",
+   "n": 2
+  },
+  {
+   "y": "2016",
+   "n": 1
+  },
+  {
+   "y": "2017",
+   "n": 3
+  },
+  {
+   "y": "2018",
+   "n": 1
+  },
+  {
+   "y": "2019",
+   "n": 2
+  },
+  {
+   "y": "2020",
+   "n": 3
+  },
+  {
+   "y": "2021",
+   "n": 5
+  },
+  {
+   "y": "2022",
+   "n": 6
+  },
+  {
+   "y": "2023",
+   "n": 10
+  },
+  {
+   "y": "2024",
+   "n": 24
+  },
+  {
+   "y": "2025",
+   "n": 67
+  },
+  {
+   "y": "2026",
+   "n": 44
+  },
+  {
+   "y": "2028",
+   "n": 1
+  },
+  {
+   "y": "2030",
+   "n": 1
+  },
+  {
+   "y": "2031",
+   "n": 1
+  }
+ ],
+ "catWeight": {
+  "appointments": 0.271,
+  "awards": 0.077,
+  "books": 0.017,
+  "defence": 0.022,
+  "international": 0.138,
+  "national": 0.105,
+  "rankings": 0.099,
+  "schemes": 0.028,
+  "scitech": 0.166,
+  "sports": 0.077
+ },
+ "note": "Observed counts from the supplied PYQ e-book; they describe what appeared, not what will appear."
+}

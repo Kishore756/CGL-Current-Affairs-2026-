@@ -1,0 +1,183 @@
+{
+ "version": "1.0.0",
+ "built": "2026-12-22",
+ "months": [
+  {
+   "id": "2026-01",
+   "label": "January 2026",
+   "file": "data/months/2026-01.json",
+   "count": 210
+  },
+  {
+   "id": "2026-02",
+   "label": "February 2026",
+   "file": "data/months/2026-02.json",
+   "count": 176
+  },
+  {
+   "id": "2026-03",
+   "label": "March 2026",
+   "file": "data/months/2026-03.json",
+   "count": 199
+  },
+  {
+   "id": "2026-04",
+   "label": "April 2026",
+   "file": "data/months/2026-04.json",
+   "count": 206
+  },
+  {
+   "id": "2026-05",
+   "label": "May 2026",
+   "file": "data/months/2026-05.json",
+   "count": 241
+  },
+  {
+   "id": "2026-06",
+   "label": "June 2026",
+   "file": "data/months/2026-06.json",
+   "count": 191
+  },
+  {
+   "id": "2026-07",
+   "label": "July 2026",
+   "file": "data/months/2026-07.json",
+   "count": 224
+  },
+  {
+   "id": "2026-08",
+   "label": "August 2026",
+   "file": "data/months/2026-08.json",
+   "count": 262
+  },
+  {
+   "id": "2026-09",
+   "label": "September 2026",
+   "file": "data/months/2026-09.json",
+   "count": 259
+  },
+  {
+   "id": "2026-10",
+   "label": "October 2026",
+   "file": "data/months/2026-10.json",
+   "count": 243
+  },
+  {
+   "id": "2026-11",
+   "label": "November 2026",
+   "file": "data/months/2026-11.json",
+   "count": 226
+  },
+  {
+   "id": "2026-12",
+   "label": "December 2026",
+   "file": "data/months/2026-12.json",
+   "count": 0
+  },
+  {
+   "id": "ref",
+   "label": "Reference & Background",
+   "file": "data/months/ref.json",
+   "count": 365
+  }
+ ],
+ "cats": [
+  {
+   "id": "appointments",
+   "name": "Appointments",
+   "icon": "👤"
+  },
+  {
+   "id": "awards",
+   "name": "Awards and Honours",
+   "icon": "🏅"
+  },
+  {
+   "id": "books",
+   "name": "Books and Authors",
+   "icon": "📖"
+  },
+  {
+   "id": "national",
+   "name": "National Affairs",
+   "icon": "🇮🇳"
+  },
+  {
+   "id": "international",
+   "name": "International Affairs",
+   "icon": "🌍"
+  },
+  {
+   "id": "schemes",
+   "name": "Government Schemes",
+   "icon": "🏛️"
+  },
+  {
+   "id": "rankings",
+   "name": "Ranking and Index",
+   "icon": "📈"
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "icon": "🏆"
+  },
+  {
+   "id": "defence",
+   "name": "Defence",
+   "icon": "🛡️"
+  },
+  {
+   "id": "scitech",
+   "name": "Science and Technology",
+   "icon": "🔬"
+  },
+  {
+   "id": "days",
+   "name": "Important Days and Themes",
+   "icon": "📅"
+  },
+  {
+   "id": "economy",
+   "name": "Economy and Banking",
+   "icon": "💰"
+  },
+  {
+   "id": "environment",
+   "name": "Environment",
+   "icon": "🌿"
+  },
+  {
+   "id": "summits",
+   "name": "Summits and Conferences",
+   "icon": "🤝"
+  },
+  {
+   "id": "artculture",
+   "name": "Art, Culture and Festivals",
+   "icon": "🎭"
+  },
+  {
+   "id": "obituary",
+   "name": "Obituaries",
+   "icon": "🕊️"
+  },
+  {
+   "id": "states",
+   "name": "State News",
+   "icon": "🗺️"
+  },
+  {
+   "id": "bills",
+   "name": "Bills and Acts",
+   "icon": "📜"
+  }
+ ],
+ "pyqLabel": "30 Sep – 28 Oct 2026 shifts",
+ "files": {
+  "pyq": "data/pyq.json",
+  "trends": "data/trends.json",
+  "updates": "data/updates.json",
+  "sources": "data/sources.json"
+ }
+}

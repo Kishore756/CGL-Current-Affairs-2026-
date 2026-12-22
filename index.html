@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SSC CGL Current Affairs Lab</title>
+<meta name="description" content="Personal SSC CGL Current Affairs learning, retention and PYQ preparation platform.">
+<meta name="theme-color" content="#0d1020">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="boot" class="boot"><div class="boot-card"><div class="logo-mark">CA</div><h1>SSC CGL Current Affairs Lab</h1><p id="boot-msg">Loading your learning library…</p><div class="bar"><span id="boot-bar"></span></div></div></div>
+<div id="app" class="app" hidden>
+  <aside class="side" id="side">
+    <a class="brand" href="#/dashboard"><span class="logo-mark">CA</span><span><b>CGL Current Affairs</b><small>Learn · Retain · Revise</small></span></a>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div class="xpmini" id="xpmini"></div>
+      <button class="btn ghost sm" id="theme-btn" title="Switch theme">Theme</button>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Menu">☰</button>
+      <form id="search-form" class="search" autocomplete="off"><input id="search-box" type="search" placeholder="Search topics, personalities, organisations, dates…" aria-label="Search"></form>
+      <div class="top-right"><span class="chip streak" id="streak-chip"></span><span class="chip xp" id="xp-chip"></span></div>
+    </header>
+    <div id="view" class="view" tabindex="-1"></div>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="modal-root"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

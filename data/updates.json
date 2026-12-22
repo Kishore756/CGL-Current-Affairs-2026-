@@ -1,0 +1,15 @@
+[
+ {
+  "id": "initial-import",
+  "date": "2026-12-22",
+  "title": "Initial import — January to November 2026",
+  "summary": "2802 topics, 1320 actual PYQs.",
+  "items": [
+   "2802 unique topics created from monthly books and annual compilations (duplicates merged, sources kept)",
+   "3476 educational images extracted from the PDFs (originals untouched)",
+   "35 topics flagged 'Needs verification'",
+   "1320 PYQs imported with original wording, options and answers",
+   "December 2026 is ready as an empty month"
+  ]
+ }
+]
