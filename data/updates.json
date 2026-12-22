@@ -3,13 +3,26 @@
   "id": "initial-import",
   "date": "2026-12-22",
   "title": "Initial import — January to November 2026",
-  "summary": "2802 topics, 1320 actual PYQs.",
+  "summary": "2767 topics, 1320 actual PYQs.",
   "items": [
-   "2802 unique topics created from monthly books and annual compilations (duplicates merged, sources kept)",
-   "3476 educational images extracted from the PDFs (originals untouched)",
+   "2767 unique topics created from monthly books and annual compilations (duplicates merged, sources kept)",
+   "1935 (one per topic) educational images extracted from the PDFs (originals untouched)",
    "35 topics flagged 'Needs verification'",
    "1320 PYQs imported with original wording, options and answers",
    "December 2026 is ready as an empty month"
+  ]
+ },
+ {
+  "id": "refinement-1",
+  "date": "2026-12-23",
+  "title": "Refinement: one image per topic, same-event topics merged, evidence-based priority",
+  "summary": "35 same-month duplicate topics folded into their twins (old ids kept as aliases); 1 picture per topic; priority from PYQ evidence; redesigned flashcards.",
+  "items": [
+   "Same-event topics inside a month merged; nothing deleted from the sources, old ids still open the merged topic",
+   "One best picture per topic, no caption",
+   "Source and verification block removed; shown only when a topic needs verification",
+   "High/Medium/Low priority from PYQ category share, headline-grade and PYQ match (docs/PRIORITY.md)",
+   "New flashcard deck: flip, swipe, keyboard, self-rating and summary"
   ]
  }
 ]

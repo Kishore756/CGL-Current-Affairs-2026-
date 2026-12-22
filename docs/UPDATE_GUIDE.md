@@ -21,6 +21,7 @@ Claude follows the workflow below and reports the results.
    python tools/parse_parmar.py work\txt\parmar_dec.txt work\parmar_raw.json
    python tools/build_topics.py work\raw work\topics_merged.json
    python tools/extract_images.py work\topics_merged.json work\txt\sources.json work\images work\images.json.log
+   python tools/pick_images.py work             # keeps ONE best picture per topic (same photo is often printed in several PDFs)
    python tools/make_batches.py work\topics_merged.json work\batches
    ```
 
@@ -36,7 +37,8 @@ Claude follows the workflow below and reports the results.
    * new topics go to `data/months/2026-12.json` (created/extended), manifest counts and version are bumped
    * a duplicate is skipped; if the new PDF supplies a source the existing topic lacks, that source is **appended** to it
    * an id that already exists with different content gets a new id; the old one is never overwritten
-   * new images are copied to `assets/images/`, nothing existing is replaced
+   * new topics get a priority (High/Medium/Low) from the same rule as the initial build (see `docs/PRIORITY.md`)
+   * new images (one per topic) are copied to `assets/images/`, nothing existing is replaced
 6. **Validate** – automatic: unique ids, no existing topic lost, no non-English text, every referenced image exists. Failures are printed and logged.
 7. **Report** – printed and appended to `docs/UPDATE_LOG.md`: new topics, updated topics (extra sources), duplicates, new images, facts needing verification, issues.
 
@@ -55,3 +57,7 @@ Parse with `tools/parse_pyq.py`, then run `tools/export_data.py` only for a fres
 ## Restoring
 
 `backups/data-<timestamp>.zip` contains the previous `data/` folder. Extract it over the repository to roll back. User progress is unaffected either way (and can be restored from a Settings backup).
+
+## Same-event topics inside one month
+
+`tools/dup_merges.json` lists topics of the same month that describe the same event (key stays, values are folded in, their old ids live on as `alias`). `merge_new.py` treats an alias id as "already present", so re-importing it never recreates the duplicate.

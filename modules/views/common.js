@@ -10,7 +10,7 @@ export function topicRow(t, { month = true, extra = '' } = {}) {
   return `<a class="titem" href="#/topic/${t.id}">
     ${t._img ? `<img class="thumb" loading="lazy" src="${t._img}" alt="">` : `<span class="thumb" style="display:grid;place-items:center;font-size:1.3rem">${catIcon(t.c)}</span>`}
     <div style="min-width:0;flex:1"><div class="tt">${esc(t.t)}</div>
-    <div class="ts">${esc(catName(t.c))}${month ? ' · ' + esc(monthLabel(t.m)) : ''}${t.imp >= 3 ? ' · <span style="color:var(--warn)">★ high-yield</span>' : ''}${t.pyq?.length ? ' · <span style="color:var(--ok)">seen in PYQ</span>' : ''}${extra}</div></div>
+    <div class="ts">${esc(catName(t.c))}${month ? ' · ' + esc(monthLabel(t.m)) : ''}${t.imp >= 3 ? ' · <span style="color:var(--warn)">★ High priority</span>' : ''}${t.pyq?.length ? ' · <span style="color:var(--ok)">seen in PYQ</span>' : ''}${extra}</div></div>
     ${r?.bm ? '<span title="Bookmarked">🔖</span>' : ''}<span class="chip" title="Status"><i class="dot ${s}"></i>${STATUS[s]}</span></a>`;
 }
 export function statusCounts(list) {

@@ -204,5 +204,27 @@
   "scitech": 0.166,
   "sports": 0.077
  },
- "note": "Observed counts from the supplied PYQ e-book; they describe what appeared, not what will appear."
+ "priorityCuts": [
+  0.5284,
+  0.2784
+ ],
+ "note": "Observed counts from the supplied PYQ e-book; they describe what appeared, not what will appear.",
+ "web": {
+  "checked": "2026-12-22",
+  "caveat": "Coaching-site blogs, not official SSC data; figures differ between sites. Used only as a soft cross-check of the PYQ evidence.",
+  "points": [
+   {
+    "t": "Tier-1 shift reviews put Current Affairs at roughly 3-5 of the 25 General Awareness questions; Static GK and General Science take most of the rest.",
+    "u": "https://www.adda247.com/exams/ssc/ssc-cgl-exam-analysis-2026/"
+   },
+   {
+    "t": "Shift reports list questions mixing current affairs with static GK (RBI/SEBI heads, indices such as HDI, plan targets) - so every event is linked to its static background here.",
+    "u": "https://www.careerpower.in/blog/ssc-cgl-exam-analysis-2026"
+   },
+   {
+    "t": "Preparation guides repeatedly name appointments, awards, sports, books and authors, schemes and international organisations as the frequent Current Affairs areas, and suggest covering the last 6-8 months.",
+    "u": "https://www.practicemock.com/blog/ssc-cgl-current-affairs/"
+   }
+  ]
+ }
 }

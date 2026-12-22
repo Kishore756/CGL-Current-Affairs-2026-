@@ -51,11 +51,16 @@ def main():
     for m in manifest["months"]:
         for t in json.loads((out / m["file"]).read_text(encoding="utf-8")):
             existing[t["id"]] = (m["id"], t)
+    aliases = {a: tid for tid, (_, t) in existing.items() for a in t.get("alias", [])}   # ids folded into another topic earlier
     print(f"existing topics: {len(existing)}   months: {[m['id'] for m in manifest['months']]}")
     merged = json.loads((work / "topics_merged.json").read_text(encoding="utf-8"))
     enr = ex.load_enriched(work)
     imgs = json.loads((work / "images.json").read_text(encoding="utf-8")) if (work / "images.json").exists() else {}
     stats = collections.Counter()
+    pick = json.loads((work / "image_pick.json").read_text(encoding="utf-8")) if (work / "image_pick.json").exists() else None   # run tools/pick_images.py first
+    tr = json.loads((data / "trends.json").read_text(encoding="utf-8")) if (data / "trends.json").exists() else {}
+    cw, cuts = tr.get("catWeight", {}), tr.get("priorityCuts")
+    chap_label = {"appointments": "Appointments", "awards": "Awards", "books": "Books and Authors", "national": "National Affairs", "international": "International Affairs", "schemes": "Govt. Schemes", "rankings": "Ranking and Index", "sports": "Sports", "defence": "Defence", "scitech": "Science and Technology"}
     # ---- Compare ----
     sigs = {tid: (sig(t), t["c"]) for tid, (_, t) in existing.items()}
     report = {"new": [], "possible_overlap": [], "duplicates": [], "source_added": [], "id_clash": [], "verify": [], "conflicts": []}
@@ -63,8 +68,15 @@ def main():
     add_src = collections.defaultdict(list)  # existing id -> [src blocks]
     used_ids = set(existing)
     for t in merged:
-        rec = ex.build_record(t, enr.get(t["id"]), imgs.get(t["id"], []), stats)
+        one = [pick[t["id"]]] if pick is not None and pick.get(t["id"]) else ([] if pick is not None else (imgs.get(t["id"]) or [])[:1])
+        rec = ex.build_record(t, enr.get(t["id"]), one, stats)
+        rec["imp0"] = rec["imp"]
+        if cuts:
+            ex.apply_priority(rec, ex.priority_score(rec, cw), cuts[0], cuts[1], cw, chap_label)
         s = sig(rec)
+        if rec["id"] in aliases and rec["id"] not in existing:
+            report["duplicates"].append((aliases[rec["id"]], rec["t"], "folded earlier"))
+            continue
         # 1) same id already on the site: this is a re-import of known content, never overwrite
         if rec["id"] in existing:
             old = existing[rec["id"]][1]

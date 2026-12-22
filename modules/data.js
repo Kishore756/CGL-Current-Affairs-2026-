@@ -10,6 +10,7 @@ export async function loadAll(progress = () => {}) {
   const tick = (msg) => progress(++done / total, msg);
   const parts = await Promise.all(man.months.map(async (m) => { const arr = await j(m.file); tick(`Loaded ${m.label}`); return arr; }));
   D.topics = parts.flat(); D.byId = new Map(D.topics.map((t) => [t.id, t]));
+  for (const t of D.topics) for (const a of t.alias || []) if (!D.byId.has(a)) D.byId.set(a, t);   // ids of same-event topics folded into this one keep working
   for (const t of D.topics) {
     t._s = [t.t, t.story, t.bg, (t.facts || []).join(' '), (t.ones || []).join(' '), (t.src || []).map((b) => (b.heading || '') + ' ' + b.paras.join(' ')).join(' '), (t.ent?.people || []).join(' '), (t.ent?.orgs || []).join(' ')].join(' \n').toLowerCase();
     t._m = t.m; t._img = t.img && t.img[0] ? 'assets/images/' + t.img[0].f : null;

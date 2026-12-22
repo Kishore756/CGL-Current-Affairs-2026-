@@ -1,72 +1,72 @@
 {
  "version": "1.0.0",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "months": [
   {
    "id": "2026-01",
    "label": "January 2026",
    "file": "data/months/2026-01.json",
-   "count": 210
+   "count": 208
   },
   {
    "id": "2026-02",
    "label": "February 2026",
    "file": "data/months/2026-02.json",
-   "count": 176
+   "count": 174
   },
   {
    "id": "2026-03",
    "label": "March 2026",
    "file": "data/months/2026-03.json",
-   "count": 199
+   "count": 197
   },
   {
    "id": "2026-04",
    "label": "April 2026",
    "file": "data/months/2026-04.json",
-   "count": 206
+   "count": 198
   },
   {
    "id": "2026-05",
    "label": "May 2026",
    "file": "data/months/2026-05.json",
-   "count": 241
+   "count": 238
   },
   {
    "id": "2026-06",
    "label": "June 2026",
    "file": "data/months/2026-06.json",
-   "count": 191
+   "count": 190
   },
   {
    "id": "2026-07",
    "label": "July 2026",
    "file": "data/months/2026-07.json",
-   "count": 224
+   "count": 220
   },
   {
    "id": "2026-08",
    "label": "August 2026",
    "file": "data/months/2026-08.json",
-   "count": 262
+   "count": 259
   },
   {
    "id": "2026-09",
    "label": "September 2026",
    "file": "data/months/2026-09.json",
-   "count": 259
+   "count": 258
   },
   {
    "id": "2026-10",
    "label": "October 2026",
    "file": "data/months/2026-10.json",
-   "count": 243
+   "count": 235
   },
   {
    "id": "2026-11",
    "label": "November 2026",
    "file": "data/months/2026-11.json",
-   "count": 226
+   "count": 225
   },
   {
    "id": "2026-12",
