@@ -12,6 +12,7 @@
 <body>
 <div id="boot" class="boot"><div class="boot-card"><div class="logo-mark">CA</div><h1>SSC CGL Current Affairs Lab</h1><p id="boot-msg">Loading your learning library…</p><div class="bar"><span id="boot-bar"></span></div></div></div>
 <div id="app" class="app" hidden>
+  <div class="scrim" id="scrim"></div>
   <aside class="side" id="side">
     <a class="brand" href="#/dashboard"><span class="logo-mark">CA</span><span><b>CGL Current Affairs</b><small>Learn · Retain · Revise</small></span></a>
     <nav id="nav"></nav>
@@ -22,9 +23,9 @@
   </aside>
   <main class="main">
     <header class="top">
-      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Menu">☰</button>
+      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="side">☰</button>
       <form id="search-form" class="search" autocomplete="off"><input id="search-box" type="search" placeholder="Search topics, personalities, organisations, dates…" aria-label="Search"></form>
-      <div class="top-right"><span class="chip streak" id="streak-chip"></span><span class="chip xp" id="xp-chip"></span></div>
+      <div class="top-right"><span class="chip streak" id="streak-chip"></span><span class="chip xp" id="xp-chip"></span><button class="icon-btn theme-top" id="theme-top" aria-label="Switch theme" title="Switch theme">🌓</button></div>
     </header>
     <div id="view" class="view" tabindex="-1"></div>
   </main>

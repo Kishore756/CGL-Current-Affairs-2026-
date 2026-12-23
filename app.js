@@ -73,8 +73,14 @@ async function boot() {
   }
   $('#boot').remove(); $('#app').hidden = false;
   onChange(chips); chips();
-  $('#theme-btn').onclick = () => { S().settings.theme = S().settings.theme === 'dark' ? 'light' : 'dark'; applyTheme(); flush(); };
-  $('#menu-btn').onclick = () => document.body.classList.toggle('nav-open');
+  const toggleTheme = () => { S().settings.theme = S().settings.theme === 'dark' ? 'light' : 'dark'; applyTheme(); flush(); };
+  $('#theme-btn').onclick = toggleTheme; $('#theme-top').onclick = toggleTheme;
+  const setNav = (open) => { document.body.classList.toggle('nav-open', open); $('#side').classList.toggle('open', open); $('#menu-btn').setAttribute('aria-expanded', open); };
+  $('#menu-btn').onclick = () => setNav(!$('#side').classList.contains('open'));
+  $('#scrim').onclick = () => setNav(false);
+  $('#side').addEventListener('click', (e) => { if (e.target.closest('a')) setNav(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setNav(false); });
+  window.addEventListener('hashchange', () => setNav(false));
   $('#search-form').onsubmit = (e) => { e.preventDefault(); const v = $('#search-box').value.trim(); if (v) location.hash = '#/search?q=' + encodeURIComponent(v); };
   window.addEventListener('hashchange', route);
   if (!location.hash) location.hash = '#/dashboard'; else route();
