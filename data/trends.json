@@ -1,6 +1,6 @@
 {
- "pyqTotal": 1320,
- "caTotal": 181,
+ "pyqTotal": 1325,
+ "caTotal": 182,
  "span": "30 Sep to 28 Oct 2026, 53 shifts",
  "caChapters": [
   {
@@ -24,11 +24,11 @@
    "n": 18
   },
   {
-   "name": "Awards",
-   "n": 14
+   "name": "Sports",
+   "n": 15
   },
   {
-   "name": "Sports",
+   "name": "Awards",
    "n": 14
   },
   {
@@ -47,7 +47,7 @@
  "subjects": [
   {
    "name": "Static GK",
-   "n": 314
+   "n": 315
   },
   {
    "name": "Polity",
@@ -55,15 +55,15 @@
   },
   {
    "name": "Current Affairs",
-   "n": 181
+   "n": 182
   },
   {
    "name": "History",
-   "n": 180
+   "n": 181
   },
   {
    "name": "Economics",
-   "n": 169
+   "n": 170
   },
   {
    "name": "Geography",
@@ -71,7 +71,7 @@
   },
   {
    "name": "Environment",
-   "n": 54
+   "n": 55
   },
   {
    "name": "Physics",
@@ -173,7 +173,7 @@
   },
   {
    "y": "2025",
-   "n": 67
+   "n": 68
   },
   {
    "y": "2026",
@@ -193,20 +193,20 @@
   }
  ],
  "catWeight": {
-  "appointments": 0.271,
+  "appointments": 0.269,
   "awards": 0.077,
-  "books": 0.017,
+  "books": 0.016,
   "defence": 0.022,
-  "international": 0.138,
-  "national": 0.105,
+  "international": 0.137,
+  "national": 0.104,
   "rankings": 0.099,
-  "schemes": 0.028,
-  "scitech": 0.166,
-  "sports": 0.077
+  "schemes": 0.027,
+  "scitech": 0.165,
+  "sports": 0.082
  },
  "priorityCuts": [
-  0.5284,
-  0.2784
+  0.5286,
+  0.2786
  ],
  "note": "Observed counts from the supplied PYQ e-book; they describe what appeared, not what will appear.",
  "web": {

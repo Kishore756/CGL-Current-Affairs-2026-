@@ -12,7 +12,7 @@
    "id": "2026-02",
    "label": "February 2026",
    "file": "data/months/2026-02.json",
-   "count": 174
+   "count": 176
   },
   {
    "id": "2026-03",
@@ -48,13 +48,13 @@
    "id": "2026-08",
    "label": "August 2026",
    "file": "data/months/2026-08.json",
-   "count": 259
+   "count": 260
   },
   {
    "id": "2026-09",
    "label": "September 2026",
    "file": "data/months/2026-09.json",
-   "count": 258
+   "count": 260
   },
   {
    "id": "2026-10",
@@ -66,7 +66,7 @@
    "id": "2026-11",
    "label": "November 2026",
    "file": "data/months/2026-11.json",
-   "count": 225
+   "count": 226
   },
   {
    "id": "2026-12",

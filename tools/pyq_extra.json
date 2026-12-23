@@ -1,0 +1,97 @@
+[
+ {
+  "subject": "Static GK",
+  "n": 315,
+  "q": "Which 2024 event underscored the vitality of South Indian temple traditions?",
+  "date": "27 Oct 2026",
+  "shift": "Shift-III",
+  "answer": "b",
+  "answer_text": "Kumbhabhishekam ceremonies",
+  "exp": "Kumbhabhishekam (temple consecration) ceremonies held in 2024 showed the vitality of South Indian temple traditions.",
+  "info": "Kumbhabhishekam is usually performed every 12 years.",
+  "page": 59,
+  "options": [
+   "Puducherry Heritage Festival",
+   "Kumbhabhishekam ceremonies",
+   "AR-guided tours of Mumbai",
+   "Virtual Gandhara museum launch"
+  ],
+  "chapter": "Miscellaneous"
+ },
+ {
+  "subject": "History",
+  "n": 3,
+  "q": "What underpins the modern academic consensus regarding the end of the Indus civilization?",
+  "date": "7 Oct 2026",
+  "shift": "Shift-I",
+  "answer": "c",
+  "answer_text": "A mixture of natural and human factors",
+  "exp": "Most historians now believe the Harappan civilisation declined due to a combination of factors — climate change, drying or shifting rivers, floods, decline of trade and other human factors — rather than a single cause.",
+  "info": "Earlier theories included the Aryan invasion (Wheeler), which is no longer widely accepted.",
+  "page": 60,
+  "options": [
+   "A single catastrophic tectonic event",
+   "Explanations relying purely on human warfare",
+   "A mixture of natural and human factors",
+   "Total certainty regarding river diversion"
+  ],
+  "chapter": "Prehistoric and Indus Valley"
+ },
+ {
+  "subject": "Economics",
+  "n": 169,
+  "q": "Ease of Doing Business (EoDB) reforms seek to enhance India's attractiveness as an investment destination for which of the following?",
+  "date": "27 Oct 2026",
+  "shift": "Shift-II",
+  "answer": "c",
+  "answer_text": "Both domestic and foreign investors",
+  "exp": "EoDB reforms aim to make India attractive to both domestic and foreign investors.",
+  "info": "India ranked 63rd in the World Bank's Doing Business 2020 report.",
+  "page": 186,
+  "options": [
+   "Domestic investors while excluding foreign investors",
+   "Foreign investors while excluding domestic investors",
+   "Both domestic and foreign investors",
+   "Government agencies rather than private investors"
+  ],
+  "chapter": "Miscellaneous"
+ },
+ {
+  "subject": "Environment",
+  "n": 53,
+  "q": "Which of the following strategies is the most ecologically sustainable for long-term water-resource management?",
+  "date": "27 Oct 2026",
+  "shift": "Shift-II",
+  "answer": "c",
+  "answer_text": "Rainwater harvesting, afforestation, and local catchment management.",
+  "exp": "Rainwater harvesting, afforestation and local catchment management are the most sustainable approach to long-term water management.",
+  "info": "Rajasthan's johads and Tamil Nadu's eris are traditional water-harvesting systems.",
+  "page": 215,
+  "options": [
+   "Mega-dam construction, river diversion, and centralised water storage.",
+   "Groundwater extraction, deep-well expansion, and emergency pumping.",
+   "Rainwater harvesting, afforestation, and local catchment management.",
+   "Canal expansion, cash-crop irrigation, and increased water diversion."
+  ],
+  "chapter": "Miscellaneous"
+ },
+ {
+  "subject": "Current Affairs",
+  "n": 181,
+  "q": "At which venue was the fourth edition of the Oriental Cup football tournament held from 7-16 July 2025?",
+  "date": "28 Oct 2026",
+  "shift": "Shift-III",
+  "answer": "c",
+  "answer_text": "Dr. Ambedkar Stadium, New Delhi",
+  "exp": "As per the exam answer key, the fourth Oriental Cup football tournament was held at Dr. Ambedkar Stadium, New Delhi in July 2025.",
+  "info": "Dr. Ambedkar Stadium is a major football venue in Delhi.",
+  "page": 246,
+  "options": [
+   "Salt Lake Stadium, Kolkata",
+   "Kalinga Stadium, Bhubaneswar",
+   "Dr. Ambedkar Stadium, New Delhi",
+   "Jawaharlal Nehru Stadium, Kochi"
+  ],
+  "chapter": "Sports"
+ }
+]

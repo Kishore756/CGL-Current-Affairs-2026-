@@ -24,5 +24,17 @@
    "High/Medium/Low priority from PYQ category share, headline-grade and PYQ match (docs/PRIORITY.md)",
    "New flashcard deck: flip, swipe, keyboard, self-rating and summary"
   ]
+ },
+ {
+  "id": "completeness-audit",
+  "date": "2026-12-23",
+  "title": "Completeness audit against the source PDFs",
+  "summary": "Every line of every monthly book and compilation was compared with the site; gaps were filled.",
+  "items": [
+   "9 Indologus items the parser had lost were recovered as new topics (then 3 merged into same-event twins)",
+   "46 missing continuation/theme lines were added to their topics as 'Also in the PDF' facts",
+   "5 PYQs lost at page breaks were typed in from the e-book: the PYQ bank is now 1,325 of the e-book's 1,325 questions",
+   "The remaining 27 dropped PYQ records were promotional pages, not questions"
+  ]
  }
 ]

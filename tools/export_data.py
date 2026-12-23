@@ -213,6 +213,8 @@ def main():
             enr[e["id"]] = e
     imgs = jload(WORK / "images.json", {})
     raw_pyq = jload(WORK / "pyq_raw.json", [])
+    have = {(q["subject"], q["n"]) for q in raw_pyq if q.get("options") and len(q["options"]) == 4 and q.get("answer") in list("abcd")}
+    raw_pyq += [q for q in jload(ROOT / "tools" / "pyq_extra.json", []) if (q["subject"], q["n"]) not in have]   # questions the parser lost at page breaks, typed from the e-book
     print(f"topics {len(merged)}  enriched {len(enr)}  with images {len(imgs)}  raw pyq {len(raw_pyq)}")
 
     # ---------- topics ----------
@@ -230,6 +232,18 @@ def main():
     for t in merged:
         rec = build_record(t, enr.get(t["id"]), one_image(t["id"]), stats)
         recs[rec["id"]] = rec
+    # lines the completeness audit (tools/fill_gaps.py) found missing from a topic: keep them as source text and as a visible fact
+    gp = jload(ROOT / "tools" / "gap_patches.json", {})
+    for tid, lines in gp.items():
+        r = recs.get(tid)
+        if not r:
+            continue
+        text = " ".join(" ".join(l.split()) for l in lines)
+        if r["src"]:
+            r["src"][-1]["paras"] = list(r["src"][-1]["paras"]) + lines
+        if text and not any(text[:40] in f for f in r["facts"]):
+            r["facts"] = list(r["facts"]) + [("Also in the PDF: " + text)[:300]]
+        stats["gap_lines"] += len(lines)
     # fold same-month duplicates (tools/dup_merges.json) into one topic; old ids stay as aliases
     dm = jload(ROOT / "tools" / "dup_merges.json", {})
     titles = dm.get("_titles", {})

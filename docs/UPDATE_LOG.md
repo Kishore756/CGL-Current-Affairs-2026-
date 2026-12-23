@@ -13,3 +13,9 @@ Every content update appends a section here (written by tools/merge_new.py).
 - Source/verification block hidden unless a topic is flagged (169 flagged).
 - Priority recomputed from PYQ evidence (see docs/PRIORITY.md).
 - Flashcards redesigned.
+
+## 2026-12-23 - Completeness audit
+- Line-by-line comparison of all monthly books and compilations with the site: >99% covered before fixes.
+- 9 lost Indologus items recovered (tools/fill_gaps.py); 46 missing lines patched into topics (tools/gap_patches.json).
+- 5 PYQs lost at page breaks added (tools/pyq_extra.json); PYQ bank = 1,325 = the e-book's own count.
+- Topics now 2,773 after same-month duplicate folding.
