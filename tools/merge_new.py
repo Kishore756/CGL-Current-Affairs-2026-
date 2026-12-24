@@ -2,6 +2,10 @@
 
 Usage:
   python merge_new.py <workdir> [--out <project root>] [--dry-run] [--pyq <pyq_raw.json>]
+      [--dup-map <dup_map.json>]   items already judged to duplicate an existing topic (tools/build_new_topics.py):
+                                   their source block, source MCQ and a few extra facts are appended to that topic
+      [--prededuped]               the new topics were already de-duplicated by build_new_topics.py: skip the loose
+                                   same-category similarity drop below (id clashes are still checked)
 
 <workdir> must contain, produced by the pipeline for the NEW pdfs only:
   topics_merged.json   (build_topics.py output)      enriched/b*.json   (enrichment output)
@@ -57,6 +61,8 @@ def main():
     enr = ex.load_enriched(work)
     imgs = json.loads((work / "images.json").read_text(encoding="utf-8")) if (work / "images.json").exists() else {}
     stats = collections.Counter()
+    dup_map = json.loads(Path(sys.argv[sys.argv.index("--dup-map") + 1]).read_text(encoding="utf-8")) if "--dup-map" in sys.argv else []
+    pre = "--prededuped" in sys.argv
     pick = json.loads((work / "image_pick.json").read_text(encoding="utf-8")) if (work / "image_pick.json").exists() else None   # run tools/pick_images.py first
     tr = json.loads((data / "trends.json").read_text(encoding="utf-8")) if (data / "trends.json").exists() else {}
     cw, cuts = tr.get("catWeight", {}), tr.get("priorityCuts")
@@ -87,7 +93,7 @@ def main():
                 continue
         # 2) strong content match with another topic in the same category
         best, bj = None, 0.0
-        for tid, (es, ec) in sigs.items():
+        for tid, (es, ec) in ({} if pre else sigs).items():
             if ec != rec["c"]:
                 continue
             j = jaccard(s, es)
@@ -117,6 +123,29 @@ def main():
         report["new"].append((rec["id"], rec["t"]))
         if rec["ver"]["status"] == "check":
             report["verify"].append((rec["id"], rec["ver"]["note"]))
+    # items judged duplicates of an existing topic: add the source block, its MCQ and a few extra facts (never a new topic)
+    extra_facts = collections.defaultdict(list); extra_mcq = collections.defaultdict(list); n_dupmap = 0
+    for d in dup_map:
+        tid = d["existing"]
+        if tid not in existing:
+            tid = aliases.get(tid, tid)
+        if tid not in existing:
+            report["conflicts"].append(("dup_map target missing", tid)); continue
+        n_dupmap += 1
+        old = existing[tid][1]
+        have = {(b["src"], tuple(b["pages"])) for b in old["src"]}
+        if (d["src"], tuple(d["pages"])) not in have:
+            add_src[tid].append({"src": d["src"], "label": d["label"], "pdf": d["pdf"], "pages": d["pages"],
+                                 "paras": d["paras"] or [d["mcq"][0]["q"] + " — " + d["mcq"][0]["options"][d["mcq"][0]["answer"]]]})
+            tag = d["label"].replace(" 2026 compilation", "").replace("Indologus ", "")
+            for line in d.get("extra", []):
+                extra_facts[tid].append(f"Also in {tag}: {line}")
+            for m in d["mcq"]:
+                if m["q"] not in {q["q"] for q in old["mcq"]} and m["answer"] is not None:
+                    extra_mcq[tid].append({"q": m["q"], "o": m["options"], "a": m["answer"], "src": m["src"], "pages": m["pages"]})
+            report["source_added"].append((tid, d["title"]))
+        else:
+            report["duplicates"].append((tid, d["title"], "already has this source"))
     n_new = sum(len(v) for v in pending.values())
     print(f"new {n_new}  duplicates {len(report['duplicates'])}  source-added {len(report['source_added'])}  id clashes {len(report['id_clash'])}")
     if dry:
@@ -132,7 +161,9 @@ def main():
     # ---- Integrate ----
     for tid, blocks in add_src.items():
         mid, t = existing[tid]
-        t["src"].extend(blocks); t["ver"]["refs"] = sorted(set(t["ver"]["refs"]) | {b["label"] for b in blocks}); t["upd"] = TODAY
+        t["src"].extend(blocks); t["facts"] = list(t["facts"]) + [f for f in extra_facts.get(tid, []) if f not in t["facts"]]
+        t["mcq"] = list(t["mcq"]) + extra_mcq.get(tid, [])
+        t["ver"]["refs"] = sorted(set(t["ver"]["refs"]) | {b["label"] for b in blocks}); t["upd"] = TODAY
         mf = next(m["file"] for m in manifest["months"] if m["id"] == mid)
         arr = json.loads((out / mf).read_text(encoding="utf-8"))
         for i, x in enumerate(arr):

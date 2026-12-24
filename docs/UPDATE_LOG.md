@@ -19,3 +19,9 @@ Every content update appends a section here (written by tools/merge_new.py).
 - 9 lost Indologus items recovered (tools/fill_gaps.py); 46 missing lines patched into topics (tools/gap_patches.json).
 - 5 PYQs lost at page breaks added (tools/pyq_extra.json); PYQ bank = 1,325 = the e-book's own count.
 - Topics now 2,773 after same-month duplicate folding.
+
+## 2026-12-24 - Six topic-wise compilations (Awards, Days, Sports, Exercises, GI Tag, Nobel)
+- Parsed with tools/dump_pdf_rows.py + tools/parse_compilation.py; compared with every existing topic by tools/build_new_topics.py (TF-IDF match + year/keyword checks + manual calls in tools/dedupe_overrides.json).
+- 408 items parsed -> 167 new topics (month "ref", ids ref-<cat>-NNN); 239 items already on the site (228 topics) -> source page, MCQ and extra facts appended to the existing topic, no new topic.
+- Practice questions without an answer key and header-only pages were skipped (sports p146, GI tag p37, Nobel p9/10/11/12/13/22); one image per new topic, 159 of 167 have one.
+- 7 new topics flagged "Needs verification". Existing topics, ids and learner progress unchanged. Validation: OK (no duplicate ids, no lost topics, no non-English text, all images present).

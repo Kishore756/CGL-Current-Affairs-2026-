@@ -1,6 +1,6 @@
 {
- "version": "1.0.0",
- "built": "2026-12-23",
+ "version": "1.1.0",
+ "built": "2026-12-24",
  "months": [
   {
    "id": "2026-01",
@@ -78,7 +78,7 @@
    "id": "ref",
    "label": "Reference & Background",
    "file": "data/months/ref.json",
-   "count": 365
+   "count": 532
   }
  ],
  "cats": [

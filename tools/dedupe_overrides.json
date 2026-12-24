@@ -1,0 +1,20 @@
+{
+ "_comment": "Manual calls made after reading the automatic matches. force_new = looks similar but is a different event/edition; force_dup = same item as the named existing topic.",
+ "force_new": [
+  "World Football Day", "National Women.s Day", "AIDS day", "FIH Hockey Nations Cup", "Junior Hockey World Cup 2025",
+  "Sarabjot Singh Won", "Hockey event at the Paris", "JAIMEX-25", "SIMBEX-25", "Beach Games \\(KIBG\\) 2025"
+ ],
+ "force_dup": {
+  "Title At .2026 US Open": "202609-spo-024",
+  "2025 ICC World Test Championship": "ref-spo-053",
+  "Nobel Prize 2025 In literature": "ref-awa-005",
+  "Highest Wicket-Taker In Women": "202609-spo-013",
+  "Paris Paralympics 2024": "ref-spo-024",
+  "2025 World Boxing Champion": "ref-spo-060",
+  "Sadbhavana Diwas 2026": "202608-day-004",
+  "^Chemistry The Nobel Prize in Chemistry 2026": "202610-awa-013",
+  "^Physiology Or Medicine$": "202610-awa-013",
+  "^Physics$": "202610-awa-013"
+ },
+ "skip_thin_titles": ["^MCQ 2026 ", "^Important Facts Nobel Prize$"]
+}

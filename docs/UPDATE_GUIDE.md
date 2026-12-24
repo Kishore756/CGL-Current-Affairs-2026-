@@ -61,3 +61,11 @@ Parse with `tools/parse_pyq.py`, then run `tools/export_data.py` only for a fres
 ## Same-event topics inside one month
 
 `tools/dup_merges.json` lists topics of the same month that describe the same event (key stays, values are folded in, their old ids live on as `alias`). `merge_new.py` treats an alias id as "already present", so re-importing it never recreates the duplicate.
+
+## Adding topic-wise compilation PDFs (Awards, Days, Sports, Exercises, GI Tag, Nobel …)
+These Indologus compilations have one MCQ plus notes per page. They are added to the topic-wise library (`ref`) without touching existing topics:
+1. `python -I tools/dump_pdf_rows.py <pdf> <pages.txt>` – text dump (tables rebuilt row by row).
+2. `python -I tools/parse_compilation.py <pages.txt> <src_key> "<label>" "<pdf name>" <default_cat> <raw.json> [--standalone]` – one record per page. Practice questions without an answer key are skipped and listed.
+3. `python -I tools/build_new_topics.py <outdir> <raw1.json> …` – compares every item with ALL existing topics (TF-IDF + rare-word and year checks, manual calls in `tools/dedupe_overrides.json`). Writes `new_topics.json` (genuinely new, ids `ref-<cat>-NNN`), `dup_map.json` (items already on the site) and `dedupe_report.txt` (read it: different years/editions are NOT duplicates).
+4. Images (`extract_images.py`, `pick_images.py`), batches (`make_batches.py`) and enrichment as in the normal flow, with `topics_merged.json` = `new_topics.json`.
+5. `python -I tools/merge_new.py <workdir> --dry-run --prededuped --dup-map <outdir>/dup_map.json`, then without `--dry-run`. Items in `dup_map.json` add their source page, MCQ and a few extra facts to the existing topic; nothing is duplicated or removed.

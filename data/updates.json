@@ -36,5 +36,17 @@
    "5 PYQs lost at page breaks were typed in from the e-book: the PYQ bank is now 1,325 of the e-book's 1,325 questions",
    "The remaining 27 dropped PYQ records were promotional pages, not questions"
   ]
+ },
+ {
+  "id": "update-2026-12-24-topicwise",
+  "date": "2026-12-24",
+  "title": "Added six topic-wise compilations: Awards, Days, Sports, Exercises, GI Tag, Nobel",
+  "summary": "167 new topics added to the topic-wise library (Reference & Background); 239 items that were already on the site were merged into their existing topics instead of being duplicated. Nothing existing was removed.",
+  "items": [
+   "167 new topics (awards 52, sports 50, defence/exercises 33, GI tag and culture 21, days 11)",
+   "239 compilation items matched 228 existing topics: the new source page, its MCQ and any extra facts were added to those topics",
+   "7 new topics flagged Needs verification (garbled or contradictory source lines)",
+   "Practice questions without an answer key were not turned into topics"
+  ]
  }
 ]

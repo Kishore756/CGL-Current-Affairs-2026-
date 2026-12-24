@@ -148,5 +148,41 @@
   "pdf": "(PYQ e-book)",
   "kind": "Actual previous-year questions",
   "topics": 1325
+ },
+ {
+  "name": "Indologus Awards and Honours 2026 compilation",
+  "pdf": "AWARDS AND HONORS 2026 (2025).pdf",
+  "kind": "Topic-wise compilation (MCQ and notes)",
+  "topics": 96
+ },
+ {
+  "name": "Indologus Days and Themes 2026 compilation",
+  "pdf": "DAYS AND THEME 2026 (2025).pdf",
+  "kind": "Topic-wise compilation (MCQ and notes)",
+  "topics": 74
+ },
+ {
+  "name": "Indologus Exercises 2026 compilation",
+  "pdf": "EXERCISES 2026 CA (2025).pdf",
+  "kind": "Topic-wise compilation (MCQ and notes)",
+  "topics": 60
+ },
+ {
+  "name": "Indologus GI Tag 2026 compilation",
+  "pdf": "GI TAG 2026 CURRENT AFFAIRS.pdf",
+  "kind": "Topic-wise compilation (MCQ and notes)",
+  "topics": 33
+ },
+ {
+  "name": "Indologus Nobel Prize 2026 compilation",
+  "pdf": "NOBEL PRIZE 2026.pdf",
+  "kind": "Topic-wise compilation (MCQ and notes)",
+  "topics": 15
+ },
+ {
+  "name": "Indologus Sports 2026 compilation",
+  "pdf": "SPORTS 2026 CA (2025 R).pdf",
+  "kind": "Topic-wise compilation (MCQ and notes)",
+  "topics": 128
  }
 ]
